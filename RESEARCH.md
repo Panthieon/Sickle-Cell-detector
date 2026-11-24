@@ -428,7 +428,7 @@ The reason hemoglobin absorbs green light so well is because of a molecule insid
 | Zero-equipment strips (HemoTypeSC, Sickle Scan) | Lateral flow | $0 | $1-5 | ~5-10 min |
 | Gazelle (Hemex Health) | Microchip electrophoresis | $1,200-3,000 | $2-5 | ~8 min |
 | Hospital HPLC analyzers (Bio-Rad Variant II, Tosoh G8/G11) | HPLC | $30,000-100,000 | $3-10 | n/a |
-| Sebia Capillarys | Capillary electrophoresis | $40,000-100,000 (system) | n/a | n/a |
+| Sebia Capillaries | Capillary electrophoresis | $40,000-100,000 (system) | n/a | 30 sec - 6.5 min|
 | Molecular / genetic (PCR, LAMP, Sanger/NGS) | DNA analysis of the HBB gene | $5,000-15,000 (isothermal/PCR cyclers), ~$100,000 (sequencers) | $10-100 | Hours to days |
 
 ### 1. Zero-Equipment Strips (HemoTypeSC, Sickle Scan)
